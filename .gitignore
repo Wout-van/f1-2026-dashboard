@@ -1,0 +1,4 @@
+# API response cache, rebuilt by scripts/fetch_data.py
+data/cache/
+__pycache__/
+.DS_Store

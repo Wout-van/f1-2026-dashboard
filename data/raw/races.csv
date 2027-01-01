@@ -1,0 +1,24 @@
+round,race_name,circuit_id,circuit_name,locality,country,date,time_utc,is_sprint_weekend,meeting_key,session_key,circuit_short_name
+1,Australian Grand Prix,albert_park,Albert Park Grand Prix Circuit,Melbourne,Australia,2026-03-08,04:00:00Z,FALSE,1279,11234,Melbourne
+2,Chinese Grand Prix,shanghai,Shanghai International Circuit,Shanghai,China,2026-03-15,07:00:00Z,TRUE,1280,11245,Shanghai
+3,Japanese Grand Prix,suzuka,Suzuka Circuit,Suzuka,Japan,2026-03-29,05:00:00Z,FALSE,1281,11253,Suzuka
+4,Miami Grand Prix,miami,Miami International Autodrome,Miami,USA,2026-05-03,20:00:00Z,TRUE,1284,11280,Miami
+5,Canadian Grand Prix,villeneuve,Circuit Gilles Villeneuve,Montreal,Canada,2026-05-24,20:00:00Z,TRUE,1285,11291,Montreal
+6,Monaco Grand Prix,monaco,Circuit de Monaco,Monte Carlo,Monaco,2026-06-07,13:00:00Z,FALSE,1286,11299,Monte Carlo
+7,Barcelona Grand Prix,catalunya,Circuit de Barcelona-Catalunya,Barcelona,Spain,2026-06-14,13:00:00Z,FALSE,1287,11307,Catalunya
+8,Austrian Grand Prix,red_bull_ring,Red Bull Ring,Spielberg,Austria,2026-06-28,13:00:00Z,FALSE,1288,11315,Spielberg
+9,British Grand Prix,silverstone,Silverstone Circuit,Silverstone,UK,2026-07-05,14:00:00Z,TRUE,1289,11326,Silverstone
+10,Belgian Grand Prix,spa,Circuit de Spa-Francorchamps,Spa,Belgium,2026-07-19,13:00:00Z,FALSE,1290,11334,Spa-Francorchamps
+11,Hungarian Grand Prix,hungaroring,Hungaroring,Budapest,Hungary,2026-07-26,13:00:00Z,FALSE,1291,11342,Hungaroring
+12,Dutch Grand Prix,zandvoort,Circuit Park Zandvoort,Zandvoort,Netherlands,2026-08-23,13:00:00Z,TRUE,1292,11353,Zandvoort
+13,Italian Grand Prix,monza,Autodromo Nazionale di Monza,Monza,Italy,2026-09-06,13:00:00Z,FALSE,1293,11361,Monza
+14,Spanish Grand Prix,madring,Madring,Madrid,Spain,2026-09-13,13:00:00Z,FALSE,1294,11369,Madring
+15,Azerbaijan Grand Prix,baku,Baku City Circuit,Baku,Azerbaijan,2026-09-26,11:00:00Z,FALSE,1295,11377,Baku
+16,Bahrain Grand Prix in Malaysia,sepang,Sepang International Circuit,Kuala Lumpur,Malaysia,2026-10-04,07:00:00Z,FALSE,1308,11731,Kuala Lumpur
+17,Singapore Grand Prix,marina_bay,Marina Bay Street Circuit,Marina Bay,Singapore,2026-10-11,12:00:00Z,TRUE,1296,11388,Singapore
+18,United States Grand Prix,americas,Circuit of the Americas,Austin,USA,2026-10-25,20:00:00Z,FALSE,1297,11396,Austin
+19,Mexico City Grand Prix,rodriguez,Autódromo Hermanos Rodríguez,Mexico City,Mexico,2026-11-01,20:00:00Z,FALSE,1298,11404,Mexico City
+20,Brazilian Grand Prix,interlagos,Autódromo José Carlos Pace,São Paulo,Brazil,2026-11-08,17:00:00Z,FALSE,1299,11412,Interlagos
+21,Las Vegas Grand Prix,vegas,Las Vegas Strip Street Circuit,Las Vegas,USA,2026-11-22,04:00:00Z,FALSE,1300,11420,Las Vegas
+22,Qatar Grand Prix,losail,Lusail International Circuit,Lusail,Qatar,2026-11-29,16:00:00Z,FALSE,1301,11428,Lusail
+23,Abu Dhabi Grand Prix,yas_marina,Yas Marina Circuit,Abu Dhabi,UAE,2026-12-06,13:00:00Z,FALSE,1302,11436,Yas Marina Circuit

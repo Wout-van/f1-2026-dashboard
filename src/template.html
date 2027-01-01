@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>{{season}} 赛季 F1 数据看板</title>
+<meta name="description" content="{{season}} 赛季 F1 积分走势、发车与完赛名次、排位与正赛速度、轮胎策略和逐圈圈速对比。">
+<link rel="icon" href="data:,">
+<style>
+{{css}}
+</style>
+</head>
+<body>
+<a class="skip" href="#board">跳到图表</a>
+
+<header class="page head">
+  <div>
+    <h1>{{season}} 赛季 F1 数据看板</h1>
+    <p class="muted">静态快照 · 数据截至 {{through}}（{{last_race}}）</p>
+  </div>
+  <nav class="nav" aria-label="页面导航"></nav>
+</header>
+
+<div class="bar" role="region" aria-label="筛选器">
+  <div class="page bar-row">
+    <div class="filters">
+      <label class="control"><span>分站</span><select id="race"></select></label>
+      <div class="picker">
+        <button type="button" class="control" id="drivers" aria-expanded="false" aria-controls="driver-list"><span>车手</span><b></b></button>
+        <div class="popover" id="driver-list" role="group" aria-label="选择车手" hidden></div>
+      </div>
+      <button type="button" class="text-button" id="reset" hidden>重置筛选</button>
+      <button type="button" class="text-button" id="undo" hidden>撤销</button>
+      <button type="button" class="text-button" id="restore" hidden>恢复默认布局</button>
+    </div>
+  </div>
+</div>
+
+<div class="page workspace">
+  <main class="main" id="board" tabindex="-1">
+    <button type="button" class="back" id="back" hidden>返回看板</button>
+    <div class="board"></div>
+
+    <section class="findings" id="findings" aria-labelledby="findings-title">
+      <h2 id="findings-title">关键发现</h2>
+      <p class="muted">所有数字都由页面使用的数据算出。点“看图”会跳到对应图表，并带上相应的筛选条件。</p>
+      <ol></ol>
+    </section>
+  </main>
+  <div class="divider" role="separator" aria-orientation="vertical" aria-label="调整面板宽度" tabindex="0" hidden></div>
+  <aside class="inspector" aria-labelledby="inspector-title" hidden></aside>
+</div>
+
+<footer class="page notes" id="notes">
+  <h2>数据来源与说明</h2>
+  <div class="note-columns">
+    <section>
+      <h3>数据来源</h3>
+      <ul>
+        <li><a href="https://github.com/jolpica/jolpica-f1" target="_blank" rel="noopener">Jolpica-F1</a>：积分榜、正赛与冲刺赛成绩、排位赛成绩。</li>
+        <li><a href="https://openf1.org/" target="_blank" rel="noopener">OpenF1</a>：逐圈时间、轮胎段、进站、赛会消息和车队颜色。</li>
+        <li>两个数据源都采用 <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a> 许可，仅限非商业用途。本页由两者整理而成，沿用同一许可。</li>
+        <li>数据于 {{fetched}}（北京时间）下载。{{season}} 是数据源里最近一个已结束的赛季，所以用它代替 2025。</li>
+        <li>原始 CSV 在项目的 data/raw 目录，处理后的 CSV 在 data/derived 目录。</li>
+        <li>非官方作品，与 Formula 1、FIA 及各车队无关。</li>
+      </ul>
+    </section>
+    <section>
+      <h3>计算方法</h3>
+      <ul>
+        <li>有效圈：剔除首圈、进站圈、出站圈、安全车、虚拟安全车、红旗、重新发车后的第一圈，以及慢于同圈全场中位数 125% 的圈。</li>
+        <li>排位差距：车手在 Q1 至 Q3 的最好成绩，比该场最快成绩慢多少。</li>
+        <li>正赛速度差距：把每个有效圈与同一圈的全场中位数相比，取全场比值的中位数，再以当站最快的车手为 0%。有效圈少于 10 圈的不计算。</li>
+        <li>全季中位数只包括参赛满 5 站的车手。</li>
+        <li>队友对比：排位差用两人都参加的最后一节计算，正赛只比较两人都取得完赛名次的场次。</li>
+      </ul>
+    </section>
+    <section>
+      <h3>数据缺口与修正</h3>
+      <ul>
+{{gaps}}
+      </ul>
+    </section>
+  </div>
+</footer>
+
+<noscript><p class="page">此页面需要启用 JavaScript 才能显示图表。</p></noscript>
+<script type="application/json" id="data">{{data}}</script>
+<script>{{plotly}}</script>
+<script>{{locale}}</script>
+<script>
+{{charts}}
+</script>
+<script>
+{{app}}
+</script>
+</body>
+</html>

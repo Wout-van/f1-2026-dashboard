@@ -1,0 +1,16 @@
+team_id,driver_a,driver_b,races,quali_a,quali_b,race_a,race_b,quali_gap_pct,pace_gap_pct,pace_races
+mercedes,antonelli,russell,23,13,10,15,6,-0.202,-0.287,22
+ferrari,hamilton,leclerc,23,10,13,11,9,0.047,0.013,21
+mclaren,norris,piastri,23,15,8,11,6,-0.085,-0.343,21
+audi,bortoleto,hulkenberg,23,10,13,6,10,0.177,0.121,19
+alpine,colapinto,gasly,23,5,18,8,11,0.253,0.247,22
+williams,albon,sainz,23,4,18,7,7,0.286,-0.067,21
+cadillac,bottas,perez,23,11,12,1,7,0.092,0.831,19
+aston_martin,alonso,stroll,23,19,2,4,3,-0.355,-0.106,19
+red_bull,hadjar,max_verstappen,20,6,11,1,15,0.128,0.546,17
+rb,arvid_lindblad,lawson,20,9,10,3,11,0.02,0.166,17
+haas,bearman,ocon,18,13,4,10,4,-0.258,-0.05,17
+haas,bearman,rafael_camara,4,3,1,4,0,-0.791,-0.631,4
+red_bull,lawson,max_verstappen,3,0,3,0,2,0.383,0.977,2
+rb,arvid_lindblad,tsunoda,3,3,0,2,1,-0.935,-0.42,3
+haas,bearman,ryo_hirakawa,1,1,0,0,0,-1.108,-0.775,1
