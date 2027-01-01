@@ -6,7 +6,9 @@ The page is in Simplified Chinese. Driver, team and circuit names stay in Englis
 
 ## Open the dashboard
 
-Open `docs/index.html` in a browser, or serve it locally:
+Live version: <https://f1-2026-dashboard.pplx.app>
+
+To run it locally, open `docs/index.html` in a browser, or serve it:
 
 ```bash
 python3 -m http.server 8000 -d docs     # then open http://localhost:8000
